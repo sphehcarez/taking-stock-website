@@ -15,7 +15,7 @@ const products = [
   {
     id: "premium-water-bottle",
     name: "Premium Water Bottle",
- itemCode: "TS-001",
+    itemCode: "TS-001",
     price: 250,
     image: "/images/taking-stock-bottle.png",
     description: "Stay hydrated with style - Taking Stock branded",
@@ -23,7 +23,7 @@ const products = [
   {
     id: "girlies-bottle",
     name: "Girlies Bottle",
- itemCode: "TS-002",
+    itemCode: "TS-002",
     price: 250,
     image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Left.png-FXkh1BgvIRQHbDtkHFpJqNNlLkdqmo.jpeg",
     description: "Healing journey companion with elegant branding",
@@ -31,7 +31,7 @@ const products = [
   {
     id: "signature-bottle",
     name: "Signature Bottle",
- itemCode: "TS-003",
+    itemCode: "TS-003",
     price: 250,
     image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Right.png-SeCBaTVUPyKJVN8syY40KNoohVpSSv.jpeg",
     description: "Butterfly design collection - premium quality",
@@ -39,7 +39,7 @@ const products = [
   {
     id: "glass-tumbler",
     name: "Glass Tumbler",
- itemCode: "TS-004",
+    itemCode: "TS-004",
     price: 180,
     image:
       "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Left%20%281%29.png-eq41g9HMhygeYgpRwSKfyHkUPW6aNQ.jpeg",
@@ -48,7 +48,7 @@ const products = [
   {
     id: "signature-tumbler",
     name: "Signature Tumbler",
- itemCode: "TS-005",
+    itemCode: "TS-005",
     price: 180,
     image:
       "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Right%20%281%29.png-M0JnZvNQBBh7pxWExN0Ng8682eIGUv.jpeg",
@@ -57,7 +57,7 @@ const products = [
   {
     id: "glass-storage-jar",
     name: "Glass Storage Jar",
- itemCode: "TS-006",
+    itemCode: "TS-006",
     price: 220,
     image: "/images/girlies-glass-jar.png",
     description: "Bamboo lid with glass straws included",
@@ -65,7 +65,7 @@ const products = [
   {
     id: "ceramic-mug",
     name: "Ceramic Mug",
- itemCode: "TS-007",
+    itemCode: "TS-007",
     price: 95,
     image: "/images/girlies-mug.png",
     description: "Blush pink interior accent - perfect for tea",
@@ -73,7 +73,7 @@ const products = [
   {
     id: "comfort-hoodie",
     name: "Comfort Hoodie",
- itemCode: "TS-008",
+    itemCode: "TS-008",
     price: 450,
     image: "/images/girlies-hoodie.png",
     description: "Soft cotton blend with elegant logo design",
@@ -81,7 +81,7 @@ const products = [
   {
     id: "canvas-tote-bag",
     name: "Canvas Tote Bag",
- itemCode: "TS-009",
+    itemCode: "TS-009",
     price: 180,
     image: "/images/girlies-tote-bag.png",
     description: "Sustainable cotton with pink straps",
@@ -89,7 +89,7 @@ const products = [
   {
     id: "healing-journal",
     name: "Healing Journal",
- itemCode: "TS-010",
+    itemCode: "TS-010",
     price: 120,
     image: "/images/girlies-journal.png",
     description: "Spiral-bound for reflection and growth",
@@ -111,7 +111,7 @@ export default function MerchandisePage() {
       name: product.name,
       price: product.price,
       image: product.image,
- itemCode: product.itemCode,
+      itemCode: product.itemCode, // ✅ added
     })
   }
 
@@ -184,56 +184,6 @@ export default function MerchandisePage() {
               </Card>
             ))}
           </div>
-
-          {/* Order Information */}
-          <div className="mt-16">
-            <Card className="glass-strong p-8 md:p-12 max-w-4xl mx-auto">
-              <CardContent>
-                <h2 className="font-serif text-3xl font-bold text-foreground mb-6 text-center">How to Order</h2>
-                <div className="grid md:grid-cols-2 gap-8">
-                  <div>
-                    <h3 className="font-semibold text-foreground mb-4">Order Process</h3>
-                    <ol className="space-y-2 text-muted-foreground">
-                      <li>1. Select your items and click "Add to Cart"</li>
-                      <li>2. Complete the order form with your details</li>
-                      <li>3. Receive your invoice via email</li>
-                      <li>4. Make payment via EFT</li>
-                      <li>5. Send proof of payment via WhatsApp</li>
-                    </ol>
-                  </div>
-                  <div>
-                    <h3 className="font-semibold text-foreground mb-4">Payment Details</h3>
-                    <div className="space-y-2 text-muted-foreground">
-                      <p>
-                        <strong>Bank:</strong> Nedbank
-                      </p>
-                      <p>
-                        <strong>Account:</strong> At The Business Clinic Pty Ltd
-                      </p>
-                      <p>
-                        <strong>Account No:</strong> 1288536437
-                      </p>
-                      <p>
-                        <strong>Branch Code:</strong> 198765
-                      </p>
-                    </div>
-                  </div>
-                </div>
-
-                <div className="text-center mt-8">
-                  <Button
-                    size="lg"
-                    className="bg-primary hover:bg-primary/90 text-primary-foreground glass-button mr-4"
-                  >
-                    Download Order Form
-                  </Button>
-                  <Button variant="outline" size="lg" className="glass border-2 bg-transparent hover:bg-primary/10">
-                    Contact Us
-                  </Button>
-                </div>
-              </CardContent>
-            </Card>
-          </div>
         </div>
       </section>
 
@@ -251,38 +201,10 @@ export default function MerchandisePage() {
             <h3 className="font-serif text-2xl font-bold text-foreground mb-2">Taking Stock</h3>
             <p className="text-muted-foreground">Measure to manage</p>
           </div>
-
-          <div className="flex flex-col md:flex-row justify-center items-center space-y-4 md:space-y-0 md:space-x-8 mb-8">
-            <Link href="/" className="text-foreground hover:text-primary transition-colors">
-              Home
-            </Link>
-            <Link href="/events" className="text-foreground hover:text-primary transition-colors">
-              Events
-            </Link>
-            <Link href="/story" className="text-foreground hover:text-primary transition-colors">
-              Our Story
-            </Link>
-            <Link href="/merchandise" className="text-primary font-semibold">
-              Catalogue
-            </Link>
-            <Link href="/testimonials" className="text-foreground hover:text-primary transition-colors">
-              Stories
-            </Link>
-            <Link href="/contact" className="text-foreground hover:text-primary transition-colors">
-              Contact
-            </Link>
-          </div>
-
-          <div className="border-t border-border pt-8">
-            <p className="text-muted-foreground">
-              © 2025 Taking Stock. All rights reserved. Designed for healing, growth, and transformation.
-            </p>
-          </div>
         </div>
       </footer>
 
       <CartSidebar isOpen={isCartOpen} onClose={() => setIsCartOpen(false)} onCheckout={handleCheckout} />
-
       <CheckoutModal isOpen={isCheckoutOpen} onClose={() => setIsCheckoutOpen(false)} />
     </div>
   )
