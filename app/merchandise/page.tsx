@@ -15,6 +15,7 @@ const products = [
   {
     id: "premium-water-bottle",
     name: "Premium Water Bottle",
+ itemCode: "TS-001",
     price: 250,
     image: "/images/taking-stock-bottle.png",
     description: "Stay hydrated with style - Taking Stock branded",
@@ -22,6 +23,7 @@ const products = [
   {
     id: "girlies-bottle",
     name: "Girlies Bottle",
+ itemCode: "TS-002",
     price: 250,
     image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Left.png-FXkh1BgvIRQHbDtkHFpJqNNlLkdqmo.jpeg",
     description: "Healing journey companion with elegant branding",
@@ -29,6 +31,7 @@ const products = [
   {
     id: "signature-bottle",
     name: "Signature Bottle",
+ itemCode: "TS-003",
     price: 250,
     image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Right.png-SeCBaTVUPyKJVN8syY40KNoohVpSSv.jpeg",
     description: "Butterfly design collection - premium quality",
@@ -36,6 +39,7 @@ const products = [
   {
     id: "glass-tumbler",
     name: "Glass Tumbler",
+ itemCode: "TS-004",
     price: 180,
     image:
       "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Left%20%281%29.png-eq41g9HMhygeYgpRwSKfyHkUPW6aNQ.jpeg",
@@ -44,6 +48,7 @@ const products = [
   {
     id: "signature-tumbler",
     name: "Signature Tumbler",
+ itemCode: "TS-005",
     price: 180,
     image:
       "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Right%20%281%29.png-M0JnZvNQBBh7pxWExN0Ng8682eIGUv.jpeg",
@@ -52,6 +57,7 @@ const products = [
   {
     id: "glass-storage-jar",
     name: "Glass Storage Jar",
+ itemCode: "TS-006",
     price: 220,
     image: "/images/girlies-glass-jar.png",
     description: "Bamboo lid with glass straws included",
@@ -59,6 +65,7 @@ const products = [
   {
     id: "ceramic-mug",
     name: "Ceramic Mug",
+ itemCode: "TS-007",
     price: 95,
     image: "/images/girlies-mug.png",
     description: "Blush pink interior accent - perfect for tea",
@@ -66,6 +73,7 @@ const products = [
   {
     id: "comfort-hoodie",
     name: "Comfort Hoodie",
+ itemCode: "TS-008",
     price: 450,
     image: "/images/girlies-hoodie.png",
     description: "Soft cotton blend with elegant logo design",
@@ -73,6 +81,7 @@ const products = [
   {
     id: "canvas-tote-bag",
     name: "Canvas Tote Bag",
+ itemCode: "TS-009",
     price: 180,
     image: "/images/girlies-tote-bag.png",
     description: "Sustainable cotton with pink straps",
@@ -80,6 +89,7 @@ const products = [
   {
     id: "healing-journal",
     name: "Healing Journal",
+ itemCode: "TS-010",
     price: 120,
     image: "/images/girlies-journal.png",
     description: "Spiral-bound for reflection and growth",
@@ -101,6 +111,7 @@ export default function MerchandisePage() {
       name: product.name,
       price: product.price,
       image: product.image,
+ itemCode: product.itemCode,
     })
   }
 

@@ -7,6 +7,7 @@ export interface CartItem {
   name: string
   price: number
   image: string
+  itemCode?: string
   quantity: number
 }
 
@@ -39,7 +40,7 @@ function cartReducer(state: CartState, action: CartAction): CartState {
         )
         return calculateTotals({ ...state, items: updatedItems })
       } else {
-        const newItem = { ...action.payload, quantity: 1 }
+        const newItem: CartItem = { ...action.payload, quantity: 1 }
         return calculateTotals({ ...state, items: [...state.items, newItem] })
       }
     }
@@ -77,7 +78,7 @@ function calculateTotals(state: CartState): CartState {
 
 interface CartContextType {
   state: CartState
-  addItem: (item: Omit<CartItem, "quantity">) => void
+  addItem: (item: Omit<CartItem, "quantity"> & { itemCode?: string }) => void
   removeItem: (id: string) => void
   updateQuantity: (id: string, quantity: number) => void
   clearCart: () => void
